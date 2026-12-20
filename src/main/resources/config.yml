@@ -1,0 +1,25 @@
+projectiles:
+  speed: 1.65
+  max-bounces: 4
+  return-distance: 28.0
+  cooldown-ticks: 6
+
+god-disc:
+  chain-targets: 10
+  chain-radius: 10.0
+  strike-lightning: true
+  one-tap-kill: true
+  death-ban: true
+  ban-reason: "Eliminated by the God Disc."
+
+disc-damage:
+  WOOD: 4.0
+  STONE: 5.5
+  COPPER: 6.5
+  GOLD: 7.5
+  IRON: 8.5
+  EMERALD: 10.0
+  DIAMOND: 11.5
+  AMETHYST: 12.5
+  NETHERITE: 14.5
+  GOD: 999.0
