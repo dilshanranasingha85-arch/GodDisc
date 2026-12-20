@@ -1,0 +1,12 @@
+name: GodDisc
+version: 1.0.0
+main: com.example.goddisc.GodDiscPlugin
+api-version: '1.21'
+commands:
+  gdisc:
+    description: Give or list throwing discs and the God Disc
+    usage: /gdisc give <player> <wood|stone|copper|gold|iron|emerald|diamond|amethyst|netherite|god>
+    permission: goddisc.admin
+permissions:
+  goddisc.admin:
+    default: op
